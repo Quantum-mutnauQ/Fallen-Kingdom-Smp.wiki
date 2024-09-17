@@ -1,3 +1,3 @@
-Welcome to the Fallen Kingdon Smp wiki!
+Welcome to the Fallen Kingdom Smp wiki!
 
 
